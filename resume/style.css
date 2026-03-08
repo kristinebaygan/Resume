@@ -1,0 +1,183 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#0a0a0a;
+color:white;
+font-family:'Press Start 2P', cursive;
+}
+
+.wrapper{
+max-width:850px;
+margin:auto;
+padding:20px;
+}
+
+header{
+background:#1a0000;
+border:3px solid #ff0000;
+padding:25px;
+margin-bottom:20px;
+}
+
+.profile-container{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.profile-pic{
+width:120px;
+height:120px;
+object-fit:cover;
+border-radius:50%;
+}
+
+.container{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.section{
+background:#120000;
+border:3px solid #ff0000;
+padding:20px;
+box-shadow:0 0 15px #ff000055;
+}
+
+.section h2{
+color:#ff4040;
+margin-bottom:15px;
+font-size:16px;
+}
+
+p,li,a{
+font-size:12px;
+line-height:2;
+}
+
+ul{
+padding-left:20px;
+}
+
+.cert-list li{
+margin-bottom:10px;
+}
+
+.cert-list a{
+color:#ff5c5c;
+text-decoration:none;
+}
+
+..cert-list a:hover{
+color:white;
+}
+
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+.cert-note{
+margin-top:10px;
+font-size:10px;
+opacity:0.7;
+}
+
+/* disable clicking on printed contact spans */
+.no-link {
+  pointer-events: none;
+  cursor: default;
+}
+
+/* SKILLS */
+
+.skill{
+margin-bottom:15px;
+}
+
+.skill-bar{
+width:100%;
+height:12px;
+background:#330000;
+border:2px solid red;
+margin-top:5px;
+}
+
+.skill-level{
+height:100%;
+background:red;
+}
+
+.medium{
+width:60%;
+}
+
+/* PROJECT */
+
+.project{
+margin-bottom:15px;
+}
+
+/* BUTTON */
+
+button{
+margin-top:15px;
+background:red;
+border:none;
+padding:10px 15px;
+color:white;
+font-family:'Press Start 2P';
+font-size:11px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff3b3b;
+}
+
+footer{
+text-align:center;
+margin-top:20px;
+padding:15px;
+border-top:2px solid red;
+font-size:10px;
+}
+
+/* MOBILE */
+
+@media (max-width:600px){
+
+.profile-container{
+flex-direction:column;
+align-items:center;
+}
+
+.profile-pic{
+width:100px;
+height:100px;
+}
+
+.wrapper{
+padding:10px;
+}
+
+.section{
+padding:15px;
+}
+
+p,li,a{
+font-size:10px;
+}
+
+}
